@@ -17,6 +17,7 @@ My approach combines hands-on experimentation, measurement-based troubleshooting
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-F5792A?style=flat-square)
+![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-D32D27?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 - Analog and digital electronics
