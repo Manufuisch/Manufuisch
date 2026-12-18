@@ -45,7 +45,7 @@ Custom C++ library featuring direct AVR register access, software debouncing and
 
 Transistor-level reconstruction of a 741 operational amplifier, focusing on analog circuit architecture, frequency compensation, stability and practical measurements.
 
-### [Ender 5 – Zero G Mercury One Conversion](https://github.com/Manufuisch/Ender-5-to-Zero-G-Mercury-One)
+### [Ender 5 – Engineering Material (PC, PA, Nylon) Printer Conversion](https://github.com/Manufuisch/Ender-5-to-Zero-G-Mercury-One)
 **Status: Planning phase**
 
 3D printer conversion project covering mechanical design, electronics selection, system integration and calibration.
